@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voces de la Costa | Tradiciones, Arte y Vida de Nuestras Playas</title>
+    
+    <!-- Metaetiquetas SEO -->
+    <meta name="description" content="Descubre la riqueza cultural, artística y turística de La Libertad, El Salvador, a través de las historias de un artesano de conchas marinas y un surfista local en el documental escolar Voces de la Costa.">
+    <meta name="keywords" content="Voces de la costa, La Libertad, El Tunco, surf El Salvador, artesanías de conchas, turismo El Salvador, UNICAES">
+    <meta name="author" content="Escuela de Turismo UNICAES">
+    
+    <!-- Open Graph (para compartir en redes sociales) -->
+    <meta property="og:title" content="Voces de la Costa | Tradiciones y Vida Costera en El Salvador">
+    <meta property="og:description" content="Un documental que muestra la vida del artesano de conchas y el surfista en las playas de La Libertad.">
+    <meta property="og:image" content="assets/titulo.png">
+    <meta property="og:type" content="website">
+
+    <!-- Fuentes Premium de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Iconos de FontAwesome para modernidad visual -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos del Sitio -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Menú de Navegación (Header) -->
+    <header class="main-header" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo-link" id="logo-nav">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <span class="logo-text">Voces de la Costa</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-links">
+                <a href="#hero" class="nav-item active" id="link-hero">Inicio</a>
+                <a href="#vida-costera" class="nav-item" id="link-vida">Vida Costera</a>
+                <a href="#alojamiento" class="nav-item" id="link-alojamiento">Alojamiento</a>
+                <a href="#detras-documental" class="nav-item" id="link-equipo">El Proyecto</a>
+                <a href="#foda-section" class="nav-item" id="link-foda">FODA</a>
+            </nav>
+
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN 1: HERO / PORTADA -->
+        <section class="hero-section" id="hero">
+            <div class="hero-background" style="background-image: linear-gradient(to bottom, rgba(3, 43, 29, 0.4), rgba(3, 43, 29, 0.9)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="hero-content container">
+                <div class="hero-logo-badge" id="hero-badge">
+                    <svg viewBox="0 0 100 100" class="lotus-svg">
+                        <!-- Logo de flor estilizado inspirado en la portada original -->
+                        <path d="M50 20 C45 35, 35 45, 20 50 C35 55, 45 65, 50 80 C55 65, 65 55, 80 50 C65 45, 55 35, 50 20 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <path d="M50 35 C47 43, 43 47, 35 50 C43 53, 47 57, 50 65 C53 57, 57 53, 65 50 C57 47, 53 43, 50 35 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                
+                <h2 class="hero-pretitle" id="hero-welcome">BIENVENIDO A</h2>
+                <h1 class="hero-title" id="hero-main-title">voces de la costa</h1>
+                <p class="hero-subtitle" id="hero-desc">TRADICIONES, ARTE Y VIDA DE NUESTRAS PLAYAS</p>
+                
+                <div class="hero-location-badge" id="hero-location">
+                    <span>LA LIBERTAD, EL SALVADOR</span>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#vida-costera" class="btn-primary" id="btn-explore">
+                        Explorar Historias <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-wave-divider">
+                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,42.4V0Z" class="shape-fill"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: BIENVENIDO A LA VIDA COSTERA (EL ARTESANO Y EL SURFISTA) -->
+        <section class="vida-costera-section" id="vida-costera">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title text-cyan" id="title-vida">Bienvenido a la vida costera</h2>
+                    <p class="section-subtitle" id="desc-vida">
+                        El proyecto documental, titulado <strong>Voces de la Costa</strong>, tiene como propósito dar a conocer la riqueza cultural, artística y turística de las costas salvadoreñas a través de las experiencias de un artesano de conchas marinas y un surfista local.
+                    </p>
+                </div>
+
+                <div class="showcase-grid">
+                    <!-- Tarjeta 1: El Artesano -->
+                    <div class="showcase-card scroll-reveal" id="card-artesano">
+                        <div class="card-image-wrapper">
+                            <img src="assets/sub_titulo.png" alt="Artesano mostrando su tienda de conchas" class="card-img">
+                            <div class="card-tag">Arte Local</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">El Artesano de Conchas</h3>
+                            <p class="card-text">
+                                En el corazón del Mercado del Mar en La Libertad, descubrimos a un maestro artesano que transforma las conchas marinas recolectadas en la playa en hermosas artesanías y accesorios únicos. A través de técnicas tradicionales, plasma la identidad de la costa y fomenta una economía local basada en la creatividad y la sostenibilidad ecológica.
+                            </p>
+                            <button class="btn-secondary" id="btn-read-artesano" onclick="openModal('artesano')">
+                                <i class="fa-solid fa-circle-play"></i> Ver Experiencia
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2: El Surfista -->
+                    <div class="showcase-card scroll-reveal" id="card-surfista">
+                        <div class="card-image-wrapper">
+                            <!-- Imagen premium de un surfista en la playa -->
+                            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=80" alt="Surfista en Playa El Tunco" class="card-img">
+                            <div class="card-tag">Deporte & Vida</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">El Surfista de El Tunco</h3>
+                            <p class="card-text">
+                                Playa El Tunco es reconocida mundialmente por sus impresionantes olas derechas. Aquí nos encontramos con un surfista local, para quien deslizarse sobre el mar es más que un deporte: es un estilo de vida y una conexión sagrada con la naturaleza. Nos comparte cómo el surf ha revolucionado la zona, promoviendo el turismo responsable y el cuidado ambiental.
+                            </p>
+                            <button class="btn-secondary" id="btn-read-surfista" onclick="openModal('surfista')">
+                                <i class="fa-solid fa-circle-play"></i> Escuchar Historia
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: ALOJAMIENTO -->
+        <section class="alojamiento-section" id="alojamiento">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title text-forest" id="title-alojamiento">Alojamiento</h2>
+                    <p class="section-subtitle text-muted" id="desc-alojamiento">
+                        Disfruta de una estadía inigualable en las costas de La Libertad. Contamos con opciones diseñadas para todo tipo de aventureros y presupuestos, rodeadas de naturaleza y con la calidez de nuestra gente.
+                    </p>
+                </div>
+
+                <div class="alojamiento-grid">
+                    <!-- Tarjeta 1: Orilla de Mar -->
+                    <div class="alojamiento-card scroll-reveal" id="alojamiento-mar">
+                        <div class="alojamiento-img-container">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Orilla de mar en La Libertad" class="alojamiento-img">
+                        </div>
+                        <div class="alojamiento-body">
+                            <h3 class="alojamiento-name">orilla de mar</h3>
+                            <p class="alojamiento-price">gratis</p>
+                            <p class="alojamiento-desc">Acampa directamente en la playa sintiendo la brisa marina, durmiendo bajo el manto de estrellas de las costas de La Libertad.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2: Ranchos -->
+                    <div class="alojamiento-card scroll-reveal" id="alojamiento-ranchos">
+                        <div class="alojamiento-img-container">
+                            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Rancho con piscina frente a la playa" class="alojamiento-img">
+                        </div>
+                        <div class="alojamiento-body">
+                            <h3 class="alojamiento-name">ranchos</h3>
+                            <p class="alojamiento-price">desde $250 por noche</p>
+                            <p class="alojamiento-desc">Propiedades privadas de primera categoría equipadas con piscina, jardines tropicales y todas las comodidades de lujo frente al mar.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 3: Hostales -->
+                    <div class="alojamiento-card scroll-reveal" id="alojamiento-hostales">
+                        <div class="alojamiento-img-container">
+                            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600&q=80" alt="Hostal rústico costero" class="alojamiento-img">
+                        </div>
+                        <div class="alojamiento-body">
+                            <h3 class="alojamiento-name">hostales</h3>
+                            <p class="alojamiento-price">desde $100 por noche</p>
+                            <p class="alojamiento-desc">La opción favorita de los surfistas y viajeros internacionales. Habitaciones cómodas con hamacas, zonas sociales y el mejor ambiente costero.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen original del mockup de alojamiento integrada armónicamente en el diseño -->
+                <div class="mockup-integration-container scroll-reveal" id="mockup-img-sec">
+                    <p class="mockup-title">Diseño de Referencia Original</p>
+                    <div class="mockup-img-wrapper">
+                        <img src="assets/alojamiento.png" alt="Mockup original de Alojamiento provisto por el usuario" class="mockup-original-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: DETRÁS DEL DOCUMENTAL (EL PROYECTO) -->
+        <section class="detras-documental-section" id="detras-documental">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title text-cyan" id="title-proyecto">El Proyecto Voces de la Costa</h2>
+                    <p class="section-subtitle" id="desc-proyecto">
+                        Este sitio web y el documental asociado nacen como una iniciativa de investigación de los alumnos de la <strong>Escuela de Turismo de la Universidad Católica de El Salvador (UNICAES)</strong>, con el fin de catalogar y promover el patrimonio inmaterial costero.
+                    </p>
+                </div>
+
+                <!-- Objetivos del Proyecto -->
+                <div class="objetivos-container grid-2">
+                    <div class="objetivos-card scroll-reveal" id="obj-general-card">
+                        <div class="icon-box"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3>Objetivo General</h3>
+                        <p>Dar a conocer la importancia cultural, artística y turística de las costas de La Libertad mediante la realización de un documental que muestre las experiencias vivenciales del artesano de conchas marinas y el surfista local.</p>
+                    </div>
+                    
+                    <div class="objetivos-card scroll-reveal" id="obj-especificos-card">
+                        <div class="icon-box"><i class="fa-solid fa-list-check"></i></div>
+                        <h3>Objetivos Específicos</h3>
+                        <ul class="styled-list">
+                            <li><i class="fa-solid fa-circle-check text-cyan"></i> Identificar las actividades tradicionales de artesanos y surfistas que enriquecen la cultura.</li>
+                            <li><i class="fa-solid fa-circle-check text-cyan"></i> Describir la importancia del surf como motor de desarrollo turístico ecológico y sostenible.</li>
+                            <li><i class="fa-solid fa-circle-check text-cyan"></i> Fomentar la valoración del patrimonio local a través de campañas y difusión audiovisual.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- El Equipo de Trabajo -->
+                <div class="equipo-section scroll-reveal" id="equipo-list">
+                    <h3 class="subsection-title text-center">Equipo de Investigación & Producción</h3>
+                    <div class="equipo-grid">
+                        <div class="equipo-member" id="member-jackelin">
+                            <div class="member-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                            <h4>Jackelin Rivas</h4>
+                            <p class="member-role">Líder y Entrevistadora</p>
+                            <span class="member-desc">Responsable de coordinar el rodaje, definir el guión y realizar la entrevista al artesano en La Libertad.</span>
+                        </div>
+
+                        <div class="equipo-member" id="member-daniel">
+                            <div class="member-avatar"><i class="fa-solid fa-camera"></i></div>
+                            <h4>Daniel Reyes</h4>
+                            <p class="member-role">Camarógrafo y Editor</p>
+                            <span class="member-desc">Encargado del registro cinematográfico, toma de fotografías de apoyo y montaje del material en CapCut.</span>
+                        </div>
+
+                        <div class="equipo-member" id="member-magaly">
+                            <div class="member-avatar"><i class="fa-solid fa-clapperboard"></i></div>
+                            <h4>Magaly Cartagena</h4>
+                            <p class="member-role">Asistente de Producción & Editora</p>
+                            <span class="member-desc">Coordinadora logística de visitas de campo y co-editora de las tomas de apoyo del surfista.</span>
+                        </div>
+
+                        <div class="equipo-member" id="member-magdalena">
+                            <div class="member-avatar"><i class="fa-solid fa-microphone-lines"></i></div>
+                            <h4>Magdalena Mejía</h4>
+                            <p class="member-role">Asistente de Grabación & Entrevistadora</p>
+                            <span class="member-desc">Responsable del control del audio y de llevar a cabo la entrevista con el surfista de Playa El Tunco.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: ANÁLISIS FODA -->
+        <section class="foda-section" id="foda-section">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <h2 class="section-title text-forest" id="title-foda">Análisis de Factibilidad & Reflexión</h2>
+                    <p class="section-subtitle text-muted" id="desc-foda">
+                        El equipo de UNICAES desarrolló un análisis FODA exhaustivo para evaluar los impactos del documental en la comunidad, la viabilidad del proyecto y las oportunidades de mercado turístico en La Libertad.
+                    </p>
+                </div>
+
+                <div class="foda-grid scroll-reveal" id="foda-cards">
+                    <!-- Fortalezas -->
+                    <div class="foda-card fortaleza" id="foda-f">
+                        <div class="foda-header">
+                            <span class="foda-letter">F</span>
+                            <h3>Fortalezas</h3>
+                        </div>
+                        <ul class="foda-list">
+                            <li>Acceso directo a testimonios de fuentes auténticas y respetadas en la zona.</li>
+                            <li>Claro reparto de roles y planificación cronológica óptima.</li>
+                            <li>Uso de herramientas de edición modernas y tomas de apoyo de alta calidad.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Oportunidades -->
+                    <div class="foda-card oportunidad" id="foda-o">
+                        <div class="foda-header">
+                            <span class="foda-letter">O</span>
+                            <h3>Oportunidades</h3>
+                        </div>
+                        <ul class="foda-list">
+                            <li>Fomento del turismo cultural a través de plataformas digitales institucionales.</li>
+                            <li>Posibilidad de presentar el documental en festivales de turismo y cultura locales.</li>
+                            <li>Alianzas con los comercios de conchas y escuelas de surf de Playa El Tunco.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Debilidades -->
+                    <div class="foda-card debilidad" id="foda-d">
+                        <div class="foda-header">
+                            <span class="foda-letter">D</span>
+                            <h3>Debilidades</h3>
+                        </div>
+                        <ul class="foda-list">
+                            <li>Recursos de grabación limitados a dispositivos móviles y micrófonos básicos.</li>
+                            <li>Dependencia del factor climático para las grabaciones a la orilla del mar.</li>
+                            <li>Dificultad de coordinación horaria con surfistas profesionales activos.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Amenazas -->
+                    <div class="foda-card amenaza" id="foda-a">
+                        <div class="foda-header">
+                            <span class="foda-letter">A</span>
+                            <h3>Amenazas</h3>
+                        </div>
+                        <ul class="foda-list">
+                            <li>Falta de interés generalizado de las nuevas generaciones por las tradiciones de artesanías.</li>
+                            <li>Saturación de contenidos digitales sobre el surf sin enfoque cultural o ecológico.</li>
+                            <li>Pérdida paulatina de playas públicas debido a privatizaciones o construcciones.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VENTANA MODAL INTERACTIVA PARA TESTIMONIOS -->
+    <div class="modal" id="testimonial-modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()" aria-label="Cerrar ventana">&times;</button>
+            <div class="modal-content-wrapper" id="modal-dynamic-content">
+                <!-- Se inyecta dinámicamente el contenido por JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="#hero" class="logo-link">
+                    <span class="logo-text text-white">Voces de la Costa</span>
+                </a>
+                <p class="footer-tagline">"Tradición, Arte y Vida de Nuestras Playas"</p>
+                <p class="footer-desc">Una producción y estudio de campo de la Escuela de Turismo de la Universidad Católica de El Salvador, Ilobasco 2026.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul class="footer-menu">
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#vida-costera">Vida Costera</a></li>
+                    <li><a href="#alojamiento">Alojamiento</a></li>
+                    <li><a href="#detras-documental">El Proyecto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h4>Contacto & Enlaces</h4>
+                <div class="social-icons">
+                    <a href="https://www.catolica.edu.sv" target="_blank" aria-label="UNICAES Website"><i class="fa-solid fa-graduation-cap"></i></a>
+                    <a href="#" aria-label="YouTube Documental"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Voces de la Costa. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lógica Interactiva (JS) -->
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+*.log
+*.ps1
+~$*.docx
+iniciar_sitio.bat
